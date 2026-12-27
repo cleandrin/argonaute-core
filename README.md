@@ -450,3 +450,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [🌐 Website](https://grabapi.dev/) • [⭐ Star](https://github.com/vahiiiid/go-rest-api-boilerplate) • [📖 Docs](https://grabapi.dev/docs/) • [🐛 Issues](https://github.com/vahiiiid/go-rest-api-boilerplate/issues) • [💬 Discussions](https://github.com/vahiiiid/go-rest-api-boilerplate/discussions)
 
 </div>
+
+
+## Independent project notice
+
+Argonaute Core is an independent project, developed under its own brand and roadmap, which will diverge completely from its starting point. It was initially based on [vahiiiid/go-rest-api-boilerplate](https://github.com/vahiiiid/go-rest-api-boilerplate) and is not affiliated with or endorsed by the upstream project or its authors. The original code remains licensed under the MIT License; the LICENSE file and original copyright notices are retained unchanged, and attribution to the original authors is preserved.
